@@ -1,1 +1,1 @@
-put images here
+[[https://github.com/Stephviolet/Practise/blob/master/Gardenia.jpg]]
